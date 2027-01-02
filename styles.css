@@ -220,7 +220,7 @@ PROJECTS
 
 .project__wrapper:hover .project__description {
   opacity: 1;
-  transform: translateY(-50%);
+  transform: translateY(-250%);
 }
 
 .project__wrapper:hover .project__img{
@@ -231,9 +231,9 @@ PROJECTS
 .project__description {
   position: absolute;
   top: 50%
-  left: 100px;
-  transform: translateY(-300%);
-  opacity: 1;
+  left: 90px;
+  transform: translateY(-100%);
+  opacity: 0;
   transition: opacity 300ms, transform 450ms ease;
   color: white;
   max-width: 550px;
@@ -242,14 +242,18 @@ PROJECTS
 .project__description--title {
   color: blue;
   font-size: 40px;
+  text-align: center;
+  
 }
 
 .project__description--sub-title{
   color: white;
+  text-align: center;
 }
 
 .project__description--para {
   color: white;
+  text-align: center;
 }
 
 .project__wrapper:hover .project__wrapper--background {
@@ -267,11 +271,11 @@ PROJECTS
 }
 
 .project__description--links {
-  color: #0000FF;
+  color: #D71920;
   font-size: 20px;
   margin-right: 16px;
+  text-align: center;
 }
-
 .project__description--para {
   margin: 16px 0;
 }
