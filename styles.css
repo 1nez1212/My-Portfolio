@@ -218,6 +218,7 @@ PROJECTS
   overflow: hidden;
 }
 
+
 .project__wrapper:hover .project__description {
   opacity: 1;
   transform: translateY(-150%);
@@ -271,11 +272,34 @@ PROJECTS
 }
 
 .project__description--links {
-  color: #D71920;
+  color: #0000FF;
   font-size: 20px;
   margin-right: 16px;
   text-align: center;
 }
+.project__description--link {
+  color: #D71920;
+}
 .project__description--para {
   margin: 16px 0;
+}
+
+.project__description--sub-title2 {
+  color: #D71920;
+  text-align: center;
+}
+
+.project__description--para2 {
+  color:#0000FF;
+  text-align: center;
+}
+
+.project__description--links2 {
+  color: #D71920;
+  font-size: 20px;
+  text-align: center;
+}
+
+.project__description--link2 {
+  color: #0000FF;
 }
