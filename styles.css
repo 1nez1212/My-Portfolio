@@ -220,7 +220,7 @@ PROJECTS
 
 .project__wrapper:hover .project__description {
   opacity: 1;
-  transform: translateY(-250%);
+  transform: translateY(-150%);
 }
 
 .project__wrapper:hover .project__img{
